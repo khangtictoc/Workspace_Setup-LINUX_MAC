@@ -1,1 +1,0 @@
-certutil -hashfile <filename> SHA256
