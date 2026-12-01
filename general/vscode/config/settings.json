@@ -4,15 +4,12 @@
   // │  SHARED SETTING (ALL OS)   │
   // │                            │
   // └────────────────────────────┘
-
-  // --- WORKING SPACE ---
-
+  // --- DEVELOPER ---
   "js/ts.updateImportsOnFileMove.enabled": "always",
   "git.autofetch": "all",
   "diffEditor.ignoreTrimWhitespace": true,
   "security.workspace.trust.untrustedFiles": "open",
   "explorer.confirmDelete": false,
-
   "editor.letterSpacing": 0.5,
   "editor.wordWrap": "on",
   "editor.formatOnSave": true,
@@ -20,69 +17,55 @@
   "editor.renderWhitespace": "boundary",
   "editor.cursorSmoothCaretAnimation": "on",
   "editor.largeFileOptimizations": false,
-  
-  "workbench.iconTheme": "catppuccin-macchiato",
-  "workbench.editor.useModal": "off",
   "workbench.colorTheme": "Atom One Dark",
   "workbench.colorCustomizations": {
-    "terminal.foreground": "#abb2bf"
+    "terminal.foreground": "#abb2bf",
   },
-
   "files.autoSave": "afterDelay",
-  
-
-  // ---- AI AGENT ----
-
-  "gitlens.ai.model": "vscode",
-  "gitlens.ai.vscode.model": "copilot:gpt-4.1",
-  
   "github.copilot.nextEditSuggestions.enabled": true,
   "github.copilot.advanced": {
     "authProvider": "github"
   },
-  "github.copilot.chat.codeGeneration.instructions": [],
+  //"github.copilot.chat.codeGeneration.instructions": [],
   "docker.extension.enableComposeLanguageServer": false,
-  "chat.viewSessions.orientation": "stacked",
   "remote.autoForwardPortsSource": "hybrid",
   "chat.mcp.gallery.enabled": true,
-
   // --- FORMAT (shared, same on all OS) ---
-
   "[html]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode",
-    "editor.formatOnSave": true
+    "editor.formatOnSave": true,
   },
   "[css]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode",
-    "editor.formatOnSave": true
+    "editor.formatOnSave": true,
   },
   "[javascript]": {
     "editor.defaultFormatter": "vscode.typescript-language-features",
-    "editor.formatOnSave": true
+    "editor.formatOnSave": true,
   },
   "[typescript]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "[javascriptreact]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode",
-    "editor.formatOnSave": true
+    "editor.formatOnSave": true,
   },
   "[vue]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode",
-    "editor.formatOnSave": true
+    "editor.formatOnSave": true,
   },
   "[yaml]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode",
     "editor.tabSize": 2,
-    "editor.formatOnSave": true
+    "editor.formatOnSave": true,
   },
   "[json]": {
     "editor.defaultFormatter": "vscode.json-language-features",
-    "editor.formatOnSave": true
+    "editor.formatOnSave": true,
   },
   "[jsonc]": {
     "editor.defaultFormatter": "vscode.json-language-features",
-    "editor.formatOnSave": true
+    "editor.formatOnSave": true,
   },
   "[markdown]": {
     "editor.unicodeHighlight.ambiguousCharacters": false,
@@ -92,17 +75,17 @@
     "editor.quickSuggestions": {
       "comments": "off",
       "strings": "off",
-      "other": "off"
-    }
+      "other": "off",
+    },
   },
   "[tf]": {
     "editor.defaultFormatter": "hashicorp.terraform",
     "editor.tabSize": 2,
-    "editor.formatOnSave": true
+    "editor.formatOnSave": true,
   },
   "[hcl]": {
     "editor.defaultFormatter": "hashicorp.terraform",
-    "editor.formatOnSave": true
+    "editor.formatOnSave": true,
   },
   "[terraform-vars]": {
     "editor.defaultFormatter": "hashicorp.terraform"
@@ -114,44 +97,59 @@
     "editor.quickSuggestions": {
       "other": true,
       "comments": false,
-      "strings": true
+      "strings": true,
     },
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
-
   "yaml.schemas": {
     "file:///c%3A/Users/tranh/.vscode/extensions/continue.continue-1.2.22-win32-x64/config-yaml-schema.json": [
+      ".continue/**/*.yaml"
+    ],
+    "file:///c%3A/Users/tranh/.vscode/extensions/continue.continue-1.2.24-win32-x64/config-yaml-schema.json": [
+      ".continue/**/*.yaml"
+    ],
+    "file:///c%3A/Users/tranh/.vscode/extensions/continue.continue-2.0.0-win32-x64/config-yaml-schema.json": [
+      ".continue/**/*.yaml"
+    ],
+    "file:///c%3A/Users/ADMIN/.vscode/extensions/continue.continue-2.0.0-win32-x64/config-yaml-schema.json": [
       ".continue/**/*.yaml"
     ]
   },
   "json.schemaDownload.trustedDomains": {
     "https://raw.githubusercontent.com/catppuccin/vscode/": true,
-    "https://github.com/fastfetch-cli/fastfetch": true
+    "https://github.com/fastfetch-cli/fastfetch": true,
   },
+  "python.analysis.typeCheckingMode": "off",
   "python.analysis.ignore": [
-        "*"
+    "*"
   ],
-
   // ---- Terminal ----
   "terminal.integrated.fontFamily": "FiraCode Nerd Font",
   "terminal.integrated.fontSize": 14,
   "terminal.integrated.letterSpacing": 0.5,
-  "terminal.integrated.suggest.enabled": true,
+  "terminal.integrated.suggest.enabled": false,
   "terminal.integrated.fontLigatures.enabled": true,
-  "terminal.integrated.defaultProfile.windows": "Ubuntu-24.04 (WSL)",
+  "workbench.iconTheme": "catppuccin-macchiato",
+  "workbench.editor.useModal": "off",
+  //"terminal.integrated.defaultProfile.windows": "Ubuntu-24.04 (WSL)",
+  "terminal.integrated.defaultProfile.windows": "PowerShell",
   "terminal.integrated.defaultProfile.linux": "zsh",
   "terminal.integrated.profiles.windows": {
     "PowerShell": {
       "source": "PowerShell",
-      "icon": "terminal-powershell"
+      "icon": "terminal-powershell",
+      "args": [
+        "-ExecutionPolicy",
+        "Bypass"
+      ]
     },
     "Command Prompt": {
       "path": [
         "${env:windir}\\Sysnative\\cmd.exe",
-        "${env:windir}\\System32\\cmd.exe"
+        "${env:windir}\\System32\\cmd.exe",
       ],
       "args": [],
-      "icon": "terminal-cmd"
+      "icon": "terminal-cmd",
     },
     "Git Bash": {
       "source": "Git Bash"
@@ -161,8 +159,8 @@
       "args": [
         "-d",
         "Ubuntu-24.04"
-      ]
-    }
+      ],
+    },
   },
   "window.newWindowProfile": "Default",
   // ---- Kubernetes ----
@@ -171,7 +169,7 @@
     "disable-linters": [
       "resource-limits",
       "resource-requests"
-    ]
+    ],
   },
   "vscode-kubernetes.log-viewer.follow": true,
   "vscode-kubernetes.log-viewer.timestamp": true,
@@ -180,28 +178,49 @@
   "vscode-kubernetes.log-viewer.destination": "Webview",
   "vscode-kubernetes.log-viewer.wrap": true,
   "vscode_custom_css.imports": [
-    "https://raw.githubusercontent.com/khangtictoc/Productive-Workspace-Set-Up/refs/heads/main/windows/utilities/configuration/Custom%20Loader%20CSS%20Javascript/custom-vs.css"
+    "https://raw.githubusercontent.com/khangtictoc/Productive-Workspace-Set-Up/refs/heads/main/windows/utilities/configuration/Custom%20Loader%20CSS%20Javascript/custom-vs.css",
   ],
-
+  "chat.editor.preferCopilotHarness": false,
   // ┌────────────────────────────┐
   // │                            │
   // │     EXTENSION SETTINGS     │
   // │                            │
   // └────────────────────────────┘
-
-
   // ===========================
   // WINDOWS ONLY
   // ===========================
-  
   "[windows]": {},
-
-
   // ===========================
   // MAC ONLY
   // ===========================
-
   "[mac]": {
-    "terminal.integrated.defaultProfile.osx": "zsh"
-  }
+    "terminal.integrated.defaultProfile.osx": "zsh",
+  },
+  "prettier.trailingComma": "none",
+  "yaml.disableSchemaDetection": [
+    "**/.github/workflows/*.yml",
+    "**/.github/workflows/*.yaml",
+    "**/.gitea/workflows/*.yml",
+    "**/.gitea/workflows/*.yaml",
+    "**/.forgejo/workflows/*.yml",
+    "**/.forgejo/workflows/*.yaml"
+  ],
+  "claudeCode.preferredLocation": "panel",
+  "chat.viewSessions.orientation": "stacked",
+  "aws.cloudformation.telemetry.enabled": true,
+  "@azure.argTenant": "",
+  "chat.tools.urls.autoApprove": {
+    "https://api.github.com": {
+      "approveRequest": true,
+      "approveResponse": false
+    },
+    "https://krew.sigs.k8s.io": {
+      "approveRequest": true,
+      "approveResponse": false
+    },
+    "https://raw.githubusercontent.com": {
+      "approveRequest": true,
+      "approveResponse": false
+    }
+  },
 }
