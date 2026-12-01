@@ -221,6 +221,22 @@
     "https://raw.githubusercontent.com": {
       "approveRequest": true,
       "approveResponse": false
+    },
+    "https://github.com": {
+      "approveRequest": true,
+      "approveResponse": false
+    },
+    "https://docs.github.com": {
+      "approveRequest": true,
+      "approveResponse": false
+    },
+    "https://release-assets.githubusercontent.com": {
+      "approveRequest": true,
+      "approveResponse": false
     }
-  }
+  },
+  "chat.tools.terminal.autoApprove": {
+    "fontist": true,
+    "winget": true
+  },
 }
