@@ -1,0 +1,1 @@
+ANTHROPIC_TARGET_API_URL=https://api.deepseek.com/anthropic headroom proxy --port 8787 --anthropic-api-url https://api.deepseek.com/anthropic
